@@ -1,0 +1,3 @@
+pijusqeure_db_user
+UfdSGnMAdvN1pady
+mongodb+srv://pijusqeure_db_user:UfdSGnMAdvN1pady@cluster0.loup58f.mongodb.net/?appName=Cluster0
